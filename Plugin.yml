@@ -1,0 +1,14 @@
+name: KyroxAntiRaid
+main: com.kyrox.antiraid.KyroxAntiRaid
+version: 1.0
+api-version: '1.20'
+commands:
+  antiraid:
+    description: Open the Anti-Raid menu
+    permission: kyrox.antiraid
+    aliases: [ar]
+permissions:
+  kyrox.antiraid:
+    default: op
+  kyrox.bypass:
+    default: op
